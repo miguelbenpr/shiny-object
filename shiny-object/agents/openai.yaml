@@ -1,0 +1,14 @@
+interface:
+  display_name: shiny-object
+  short_description: Pick one idea, test the plan and finish what you start
+  default_prompt: Use $shiny-object to look at my half-finished projects and help
+    me finish one.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

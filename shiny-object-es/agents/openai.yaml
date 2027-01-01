@@ -1,0 +1,14 @@
+interface:
+  display_name: shiny-object-es
+  short_description: Elige una idea, comprueba el plan y termina lo que empiezas
+  default_prompt: Usa $shiny-object-es para revisar lo que tengo a medias y ayudarme
+    a terminarlo.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
